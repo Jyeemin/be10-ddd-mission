@@ -18,6 +18,6 @@ public class MemberJoinUseCase {
         });
 
         memberRepository.save(new Member(username, password, nickname));
-        return new RsData<>("200-1","회원이 회원가입하였습니다.");
+        return new RsData<>("200-1","회원이 생성되었습니다.");
     }
 }
