@@ -46,9 +46,6 @@ public class PostDataInit {
         PostMember user2Member = postFacade.findMemberByUsername("user2").get();
         PostMember user3Member = postFacade.findMemberByUsername("user3").get();
 
-        RsData<Post> rs = postFacade.write(user1Member,"안녕하세요","반갑습니다.");
-        log.debug("===결과 메시지: "+ rs.getMsg());
-
         RsData<Post> post1RsData = postFacade.write(user1Member, "제목1", "내용1");
         log.debug(post1RsData.getMsg());
 
