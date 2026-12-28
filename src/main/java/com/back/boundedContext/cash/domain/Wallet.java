@@ -2,6 +2,7 @@ package com.back.boundedContext.cash.domain;
 
 import com.back.global.jpa.entity.BaseEntity;
 import com.back.global.jpa.entity.BaseManualIdAndTime;
+import com.back.shared.cash.dto.WalletDto;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -31,18 +32,27 @@ public class Wallet extends BaseManualIdAndTime {
         this.holder = holder;
     }
 
+    public WalletDto toDto() {
+        return new WalletDto(
+                getId(),
+                getCreateDate(),
+                getModifyDate(),
+                holder.getId(),
+                holder.getUsername(),
+                balance
+        );
+    }
+
     public boolean hasBalance() {
         return balance > 0;
     }
 
-    //잔액 증가
     public void credit(long amount, CashLog.EventType eventType, String relTypeCode, int relId) {
         balance += amount;
 
         addCashLog(amount, eventType, relTypeCode, relId);
     }
 
-    //거래 기록 생성
     public void credit(long amount, CashLog.EventType eventType, BaseEntity rel) {
         credit(amount, eventType, rel.getModelTypeCode(), rel.getId());
     }

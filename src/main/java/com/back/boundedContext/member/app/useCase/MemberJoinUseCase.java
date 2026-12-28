@@ -1,11 +1,10 @@
-package com.back.boundedContext.member.app.useCase;
+package com.back.boundedContext.member.app;
 
 import com.back.boundedContext.member.domain.Member;
 import com.back.boundedContext.member.out.MemberRepository;
 import com.back.global.eventPublisher.EventPublisher;
 import com.back.global.exception.DomainException;
 import com.back.global.rsData.RsData;
-import com.back.shared.member.dto.MemberDto;
 import com.back.shared.member.event.MemberJoinedEvent;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
@@ -22,7 +21,9 @@ public class MemberJoinUseCase {
         });
 
         Member member = memberRepository.save(new Member(username, password, nickname));
-        eventPublisher.publish(new MemberJoinedEvent(new MemberDto(member)));
-        return new RsData<>("200-1","회원이 생성되었습니다.",member);
+
+        eventPublisher.publish(new MemberJoinedEvent(member.toDto()));
+
+        return new RsData<>("201-1", "%d번 회원이 생성되었습니다.".formatted(member.getId()), member);
     }
 }

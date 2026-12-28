@@ -1,8 +1,8 @@
 package com.back.boundedContext.post.app.facade;
 
 import com.back.boundedContext.post.app.PostSupport;
+import com.back.boundedContext.post.app.PostWriteUseCase;
 import com.back.boundedContext.post.app.useCase.PostSyncMemberUseCase;
-import com.back.boundedContext.post.app.useCase.PostWriteUseCase;
 import com.back.boundedContext.post.domain.Post;
 import com.back.boundedContext.post.domain.PostMember;
 import com.back.global.rsData.RsData;
