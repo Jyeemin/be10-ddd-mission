@@ -1,7 +1,7 @@
 package com.back.boundedContext.post.in;
 
 
-import com.back.boundedContext.post.app.facade.PostFacade;
+import com.back.boundedContext.post.app.PostFacade;
 import com.back.boundedContext.post.domain.Post;
 import com.back.shared.post.dto.PostDto;
 import lombok.RequiredArgsConstructor;

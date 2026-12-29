@@ -1,4 +1,4 @@
-package com.back.boundedContext.post.app.useCase;
+package com.back.boundedContext.post.app;
 
 import com.back.boundedContext.post.domain.PostMember;
 import com.back.boundedContext.post.out.PostMemberRepository;

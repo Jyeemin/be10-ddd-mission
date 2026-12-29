@@ -1,4 +1,4 @@
-package com.back.boundedContext.member.app.useCase;
+package com.back.boundedContext.member.app;
 
 import com.back.boundedContext.member.domain.MemberPolicy;
 import lombok.RequiredArgsConstructor;

@@ -1,8 +1,5 @@
-package com.back.boundedContext.member.app.facade;
+package com.back.boundedContext.member.app;
 
-import com.back.boundedContext.member.app.MemberJoinUseCase;
-import com.back.boundedContext.member.app.MemberSupport;
-import com.back.boundedContext.member.app.useCase.MemberGetRandomSecureTipUseCase;
 import com.back.boundedContext.member.domain.Member;
 import com.back.global.rsData.RsData;
 import lombok.RequiredArgsConstructor;

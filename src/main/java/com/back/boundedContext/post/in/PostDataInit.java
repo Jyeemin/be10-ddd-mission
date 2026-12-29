@@ -1,9 +1,7 @@
 package com.back.boundedContext.post.in;
 
 
-import com.back.boundedContext.member.app.facade.MemberFacade;
-import com.back.boundedContext.member.domain.Member;
-import com.back.boundedContext.post.app.facade.PostFacade;
+import com.back.boundedContext.post.app.PostFacade;
 import com.back.boundedContext.post.domain.Post;
 import com.back.boundedContext.post.domain.PostMember;
 import com.back.global.rsData.RsData;
